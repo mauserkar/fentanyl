@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fentanyl</string>
+    <string name="ssh_server_channel_name">SSH &amp; Proxy Services</string>
+    <string name="ssh_server_channel_description">Ongoing notification while the local SSH server or HTTP proxy is running</string>
+    <string name="ssh_server_notification_stop">Stop</string>
+</resources>
